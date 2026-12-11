@@ -1,5 +1,7 @@
 # The Cosmic Boundary Singularity Hypothesis
 
+![The Cosmic Boundary Singularity Hypothesis in one picture: the boundary is the light cone of the final singularity; it grows, turns around about 5 billion years ago as dark energy crosses w = −1, and closes to a point when spacetime ends](paper/CBS_explainer.png)
+
 Code, results and paper for **"The Cosmic Boundary Singularity Hypothesis: Dark Energy from the Light Cone of a Future Singularity"** (E. Afram, 2026).
 
 The hypothesis: the universe ends in a singularity; the light cone of that ending, the future event horizon, is the boundary every observer sees; and the energy of this boundary, ρ_b ∝ L^(Δ−2), is the dark energy. For Δ > 2 dark energy crosses w = −1 when the horizon begins to close, and for 2 < Δ < 3 the ending is a sudden singularity of infinite curvature.
@@ -57,7 +59,7 @@ Run every script from inside `analysis/`. Each writes the result file named in t
 
 ## Building the paper
 
-From inside `paper/build/`: `python make_figs.py ../../analysis/extras.json` draws the spacetime and w(z) figures as HTML pages, which headless Chrome renders to PNG; `python build_paper.py` turns `../paper.md` into `paper.html` with MathML equations; Chrome prints that to `raw.pdf`; and `python finish_pdf.py` adds page numbers and metadata. Figures 2 and 3 were drawn from `sn_des_prof.json` and `wbins_*.json` as charts in the paper's working document.
+From inside `paper/build/`: `python make_figs.py ../../analysis/extras.json` draws the spacetime and w(z) figures as HTML pages, which headless Chrome renders to PNG (`python make_explainer.py ../../analysis/extras.json` does the same for the one-page explainer above, rendered at 1600 × 900 with a device scale factor of 2); `python build_paper.py` turns `../paper.md` into `paper.html` with MathML equations; Chrome prints that to `raw.pdf`; and `python finish_pdf.py` adds page numbers and metadata. Figures 2 and 3 were drawn from `sn_des_prof.json` and `wbins_*.json` as charts in the paper's working document.
 
 ## Notes
 
