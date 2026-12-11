@@ -1,0 +1,7 @@
+# supernova data are downloaded from their original releases (see README)
+analysis/sn_data/
+__pycache__/
+*.pyc
+*.log
+paper/build/*.html
+paper/build/raw.pdf

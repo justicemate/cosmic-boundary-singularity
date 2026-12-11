@@ -1,0 +1,35 @@
+[
+ {
+  "Delta": 2.75,
+  "dchi2": -3.29,
+  "beta": 0.569,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0, p -> inf (Type II sudden, curvature -> inf)",
+   "a_end": 2.09,
+   "t_Gyr": 14.8
+  }
+ },
+ {
+  "Delta": 2.9,
+  "dchi2": -3.78,
+  "beta": 0.562,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0, p -> inf (Type II sudden, curvature -> inf)",
+   "a_end": 2.01,
+   "t_Gyr": 14.5
+  }
+ },
+ {
+  "Delta": 2.95,
+  "dchi2": -3.94,
+  "beta": 0.561,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0, p -> inf (Type II sudden, curvature -> inf)",
+   "a_end": 1.99,
+   "t_Gyr": 14.4
+  }
+ }
+]

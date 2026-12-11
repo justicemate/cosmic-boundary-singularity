@@ -1,0 +1,114 @@
+{
+ "CBS 2sqrt2 (DES)": {
+  "Delta": 2.8284,
+  "a_end": 2.089,
+  "L_today_assumed": 0.6944168012661636,
+  "L_today_true": 0.6944169673888356,
+  "rel_err_today": 2.3922611322056154e-07,
+  "checks": {
+   "a=1.00": [
+    0.6944,
+    0.6944
+   ],
+   "a=1.28": [
+    0.5868,
+    0.5868
+   ],
+   "a=1.65": [
+    0.3943,
+    0.3943
+   ],
+   "a=1.99": [
+    0.1353,
+    0.1353
+   ]
+  },
+  "apparent_horizon_ever_shrinks": false,
+  "max_dlnH_dlna": -0.577591740493089,
+  "event_horizon_HL_today": 0.6944168012661636
+ },
+ "CBS 2sqrt2 (Pantheon+)": {
+  "Delta": 2.8284,
+  "a_end": 2.181,
+  "L_today_assumed": 0.7200904730042459,
+  "L_today_true": 0.7200906421573343,
+  "rel_err_today": 2.3490527236732913e-07,
+  "checks": {
+   "a=1.00": [
+    0.7201,
+    0.7201
+   ],
+   "a=1.28": [
+    0.6206,
+    0.6206
+   ],
+   "a=1.65": [
+    0.4433,
+    0.4433
+   ],
+   "a=2.07": [
+    0.1384,
+    0.1384
+   ]
+  },
+  "apparent_horizon_ever_shrinks": false,
+  "max_dlnH_dlna": -0.5515442071944072,
+  "event_horizon_HL_today": 0.7200904730042458
+ },
+ "CBS free (DES)": {
+  "Delta": 3.6723,
+  "a_end": 2.04,
+  "L_today_assumed": 0.7619176406961335,
+  "L_today_true": 0.7619177960711812,
+  "rel_err_today": 2.0392626134598134e-07,
+  "checks": {
+   "a=1.00": [
+    0.7619,
+    0.7619
+   ],
+   "a=1.28": [
+    0.6698,
+    0.6698
+   ],
+   "a=1.65": [
+    0.474,
+    0.474
+   ],
+   "a=1.94": [
+    0.1924,
+    0.1924
+   ]
+  },
+  "apparent_horizon_ever_shrinks": false,
+  "max_dlnH_dlna": -0.6510294511220005,
+  "event_horizon_HL_today": 0.7619176406961335
+ },
+ "CBS free (Pantheon+)": {
+  "Delta": 3.363,
+  "a_end": 2.142,
+  "L_today_assumed": 0.7660087997008249,
+  "L_today_true": 0.7660089637395218,
+  "rel_err_today": 2.1414722883582855e-07,
+  "checks": {
+   "a=1.00": [
+    0.766,
+    0.766
+   ],
+   "a=1.28": [
+    0.6774,
+    0.6774
+   ],
+   "a=1.65": [
+    0.5015,
+    0.5015
+   ],
+   "a=2.04": [
+    0.181,
+    0.181
+   ]
+  },
+  "apparent_horizon_ever_shrinks": false,
+  "max_dlnH_dlna": -0.6083617466970557,
+  "event_horizon_HL_today": 0.7660087997008248
+ }
+}

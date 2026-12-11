@@ -1,0 +1,15 @@
+[
+ {
+  "Delta": 2.8284,
+  "dchi2": -3.55,
+  "beta": 0.565,
+  "H0": 67.6,
+  "Om0": 0.314,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0, p -> inf (Type II sudden, curvature -> inf)",
+   "a_end": 2.05,
+   "t_Gyr": 14.6
+  }
+ }
+]

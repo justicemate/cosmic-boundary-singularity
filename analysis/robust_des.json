@@ -1,0 +1,119 @@
+{
+ "all data": {
+  "lcdm": 1648.46,
+  "w0wa": -9.74,
+  "cbs_2sqrt2": -8.39,
+  "cbs_free": -9.84,
+  "Delta_free": 3.67,
+  "H0": {
+   "lcdm": 68.56,
+   "w0wa": 67.74,
+   "cbs_2sqrt2": 67.71,
+   "cbs_free": 67.75
+  }
+ },
+ "without BGS z=0.30": {
+  "lcdm": 1648.45,
+  "w0wa": -9.95,
+  "cbs_2sqrt2": -8.38,
+  "cbs_free": -10.04,
+  "Delta_free": 3.8,
+  "H0": {
+   "lcdm": 68.55,
+   "w0wa": 67.84,
+   "cbs_2sqrt2": 67.71,
+   "cbs_free": 67.84
+  }
+ },
+ "without LRG z=0.51": {
+  "lcdm": 1645.07,
+  "w0wa": -10.69,
+  "cbs_2sqrt2": -8.31,
+  "cbs_free": -10.77,
+  "Delta_free": 4.02,
+  "H0": {
+   "lcdm": 68.61,
+   "w0wa": 67.98,
+   "cbs_2sqrt2": 67.89,
+   "cbs_free": 67.99
+  }
+ },
+ "without LRG z=0.71": {
+  "lcdm": 1641.99,
+  "w0wa": -7.28,
+  "cbs_2sqrt2": -6.33,
+  "cbs_free": -7.29,
+  "Delta_free": 3.55,
+  "H0": {
+   "lcdm": 68.31,
+   "w0wa": 67.71,
+   "cbs_2sqrt2": 67.66,
+   "cbs_free": 67.71
+  }
+ },
+ "without LRG+ELG z=0.93": {
+  "lcdm": 1646.61,
+  "w0wa": -8.58,
+  "cbs_2sqrt2": -7.77,
+  "cbs_free": -8.67,
+  "Delta_free": 3.5,
+  "H0": {
+   "lcdm": 68.42,
+   "w0wa": 67.65,
+   "cbs_2sqrt2": 67.61,
+   "cbs_free": 67.66
+  }
+ },
+ "without ELG z=1.32": {
+  "lcdm": 1647.76,
+  "w0wa": -9.32,
+  "cbs_2sqrt2": -8.13,
+  "cbs_free": -9.41,
+  "Delta_free": 3.66,
+  "H0": {
+   "lcdm": 68.53,
+   "w0wa": 67.72,
+   "cbs_2sqrt2": 67.68,
+   "cbs_free": 67.73
+  }
+ },
+ "without QSO z=1.48": {
+  "lcdm": 1647.92,
+  "w0wa": -9.74,
+  "cbs_2sqrt2": -8.45,
+  "cbs_free": -9.84,
+  "Delta_free": 3.66,
+  "H0": {
+   "lcdm": 68.58,
+   "w0wa": 67.74,
+   "cbs_2sqrt2": 67.71,
+   "cbs_free": 67.75
+  }
+ },
+ "without Lya z=2.33": {
+  "lcdm": 1648.32,
+  "w0wa": -9.72,
+  "cbs_2sqrt2": -8.29,
+  "cbs_free": -9.84,
+  "Delta_free": 3.74,
+  "H0": {
+   "lcdm": 68.56,
+   "w0wa": 67.74,
+   "cbs_2sqrt2": 67.71,
+   "cbs_free": 67.76
+  }
+ },
+ "with SH0ES H0 = 73.04 +- 1.04": {
+  "lcdm": 1665.73,
+  "w0wa": -6.74,
+  "cbs_2sqrt2": -5.37,
+  "cbs_free": -7.07,
+  "Delta_free": 3.75,
+  "H0": {
+   "lcdm": 68.87,
+   "w0wa": 68.92,
+   "cbs_2sqrt2": 68.93,
+   "cbs_free": 68.95
+  }
+ }
+}

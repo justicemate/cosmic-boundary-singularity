@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Cosmic Boundary Singularity Hypothesis: Dark Energy from the Light Cone of a Future Singularity"
+authors:
+  - family-names: Afram
+    given-names: Eli
+    affiliation: Independent researcher
+type: software
+date-released: 2026-12-11
+license: MIT

@@ -1,0 +1,33 @@
+@page { size: A4; margin: 24mm 21mm 22mm 21mm; }
+html { -webkit-print-color-adjust: exact; }
+body { font-family: Cambria, "Times New Roman", serif; font-size: 10.4pt; line-height: 1.42; color: #111; hyphens: auto; }
+h1 { font-size: 21pt; line-height: 1.2; text-align: center; margin: 4mm 0 3mm; font-weight: 700; }
+.byline { text-align: center; margin-bottom: 7mm; }
+.byline .author { font-size: 12.5pt; }
+.byline .meta { font-size: 9.5pt; color: #555; margin-top: 1mm; }
+.abstract { margin: 0 9mm 6mm; padding: 3.5mm 5mm; border-top: 0.8pt solid #333; border-bottom: 0.8pt solid #333; font-size: 9.7pt; }
+.abstract p { margin: 0 0 2.2mm; }
+h2.abs { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 2mm; text-align: center; }
+.keywords { font-size: 9pt; margin-top: 3mm !important; }
+h2 { font-size: 13pt; margin: 7mm 0 2mm; break-after: avoid; }
+h3 { font-size: 11pt; font-style: italic; margin: 4.5mm 0 1.5mm; break-after: avoid; }
+p { margin: 0 0 2.4mm; text-align: justify; orphans: 3; widows: 3; }
+a { color: #1a3d7c; text-decoration: none; }
+ul, ol { margin: 0 0 2.6mm; padding-left: 6mm; }
+li { margin-bottom: 1.2mm; text-align: justify; }
+sub, sup { font-size: 0.72em; line-height: 0; }
+.eq { display: flex; align-items: center; margin: 3mm 0; break-inside: avoid; }
+.eq math { flex: 1; font-size: 1.08em; }
+.eqno { width: 10mm; text-align: right; color: #333; }
+math { font-family: "Cambria Math", math; }
+table { border-collapse: collapse; width: 100%; margin: 2.5mm 0 3.5mm; font-size: 8.6pt; line-height: 1.3; break-inside: avoid; border-top: 1pt solid #222; border-bottom: 1pt solid #222; }
+th { text-align: left; font-weight: 700; border-bottom: 0.6pt solid #222; padding: 1.4mm 1.6mm; vertical-align: bottom; }
+td { padding: 1.1mm 1.6mm; vertical-align: top; border-bottom: 0.3pt solid #ddd; }
+tbody tr:last-child td { border-bottom: none; }
+figure { margin: 4mm 0 4mm; break-inside: avoid; }
+figure img { width: 100%; display: block; }
+figcaption { font-size: 8.8pt; color: #222; margin-top: 1.5mm; text-align: justify; }
+h2.refs + ol { font-size: 8.6pt; line-height: 1.32; padding-left: 7mm; }
+h2.refs + ol li { margin-bottom: 0.9mm; text-align: left; }
+
+.byline .affil { font-size: 10.5pt; color: #444; margin-top: 2px; }

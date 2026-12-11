@@ -1,0 +1,54 @@
+[
+ {
+  "Delta": 2.8284,
+  "dchi2": -6.27,
+  "beta": 0.597,
+  "H0": 67.9,
+  "Om0": 0.312,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0, p -> inf (Type II sudden, curvature -> inf)",
+   "a_end": 2.18,
+   "t_Gyr": 15.8
+  }
+ },
+ {
+  "Delta": 2.6,
+  "dchi2": -5.55,
+  "beta": 0.564,
+  "H0": 67.9,
+  "Om0": 0.311,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0, p -> inf (Type II sudden, curvature -> inf)",
+   "a_end": 2.14,
+   "t_Gyr": 14.7
+  }
+ },
+ {
+  "Delta": 4.25,
+  "dchi2": -5.46,
+  "beta": 0.661,
+  "H0": 68.0,
+  "Om0": 0.314,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0 (weak singularity, curvature finite)",
+   "a_end": 2.02,
+   "t_Gyr": 17.4
+  }
+ },
+ {
+  "Delta": 4.5,
+  "dchi2": -4.6,
+  "beta": 0.666,
+  "H0": 68.0,
+  "Om0": 0.314,
+  "future": {
+   "dm_goes_negative": false,
+   "fate": "boundary closes, rho -> 0 (weak singularity, curvature finite)",
+   "a_end": 2.0,
+   "t_Gyr": 17.5
+  }
+ }
+]
